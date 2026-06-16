@@ -1,0 +1,7 @@
+Yilmaz,Ada 87
+Demir,Kerem 64
+Kaya,Elif 92
+Sahin,Mert 58
+Arslan,Zeynep 73
+Dogan,Can 100
+Celik,Naz 45
